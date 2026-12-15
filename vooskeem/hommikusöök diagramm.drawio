@@ -49,14 +49,26 @@
         <mxCell id="xao6BYFR2cnAKqFjS7jc-13" value="valan piima&amp;nbsp;&lt;div&gt;kausi&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
           <mxGeometry x="70" y="630" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="xao6BYFR2cnAKqFjS7jc-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="xao6BYFR2cnAKqFjS7jc-15" target="xao6BYFR2cnAKqFjS7jc-17">
+        <mxCell id="xao6BYFR2cnAKqFjS7jc-20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="xao6BYFR2cnAKqFjS7jc-15" target="xao6BYFR2cnAKqFjS7jc-19">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="xao6BYFR2cnAKqFjS7jc-15" value="näm näm" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
           <mxGeometry x="70" y="730" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="xao6BYFR2cnAKqFjS7jc-17" value="algus" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="70" y="840" width="120" height="80" as="geometry" />
+        <mxCell id="xao6BYFR2cnAKqFjS7jc-17" value="lõpp" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="1030" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="xao6BYFR2cnAKqFjS7jc-23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="xao6BYFR2cnAKqFjS7jc-19" target="xao6BYFR2cnAKqFjS7jc-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xao6BYFR2cnAKqFjS7jc-19" value="panen piima külmkappi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="830" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xao6BYFR2cnAKqFjS7jc-27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="xao6BYFR2cnAKqFjS7jc-22" target="xao6BYFR2cnAKqFjS7jc-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xao6BYFR2cnAKqFjS7jc-22" value="panen kausi nõudepesumasina" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="930" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
