@@ -1,0 +1,70 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="VqDA5EczuhN3Xx3m8fnm">
+    <mxGraphModel dx="975" dy="586" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-1" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Hommikusöök&lt;/h1&gt;&lt;p&gt;Siin on minu hommikusöök kuupäeval 15-det-2026 vooskeemina&lt;/p&gt;" vertex="1">
+          <mxGeometry height="120" width="180" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;strokeColor=#6c8ebf;gradientColor=#7ea6e0;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="40" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Vooskeem algab ja lõppeb ovaaliga" vertex="1">
+          <mxGeometry height="30" width="110" x="200" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-4" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#f8cecc;gradientColor=#ea6b66;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Tegevused (andmetega või ilma) on rööpkülikus" vertex="1">
+          <mxGeometry height="30" width="130" x="200" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcd28;gradientColor=#ffa500;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Välised tegevused kus algoritm ootab välise tegevuse lõppemise järgi" vertex="1">
+          <mxGeometry height="30" width="150" x="200" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-9" edge="1" parent="1" source="9ILvaBnTqUBd84r7kQoD-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-11" connectable="0" parent="9ILvaBnTqUBd84r7kQoD-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="JAH" vertex="1">
+          <mxGeometry relative="1" x="0.307" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-10" edge="1" parent="1" source="9ILvaBnTqUBd84r7kQoD-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-12" connectable="0" parent="9ILvaBnTqUBd84r7kQoD-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="EI" vertex="1">
+          <mxGeometry relative="1" x="0.3165" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-14" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="105" y="610" />
+              <mxPoint x="105" y="610" />
+            </Array>
+            <mxPoint x="45" y="610" as="sourcePoint" />
+            <mxPoint x="155" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-8" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;" value="KAS on või mitte?" vertex="1">
+          <mxGeometry height="80" width="80" x="60" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Algoritm/Vooskeem hargneb mingi otsuse või tingimuse abil, kus kontrollitakse ühte muutujat korraga, ning otsustatakse kas tingimus täitub või mitte. Eralduvatel suundadel on kirjas kas JAH või EI" vertex="1">
+          <mxGeometry height="95" width="150" x="200" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="9ILvaBnTqUBd84r7kQoD-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Nool näitab millises suunas minna, ning ühendab üksteisele järgnevad kujundid. Nool *ei ole* joon" vertex="1">
+          <mxGeometry height="60" width="150" x="200" y="600" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
