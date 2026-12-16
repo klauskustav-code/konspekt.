@@ -1,0 +1,43 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Leht-1" id="0lRrSkyDmazcg4jiNJXx">
+    <mxGraphModel dx="448" dy="697" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8JmKrVQzvMRU-ZT-EWdS-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8JmKrVQzvMRU-ZT-EWdS-1" target="8JmKrVQzvMRU-ZT-EWdS-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8JmKrVQzvMRU-ZT-EWdS-1" value="algus" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="50" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="8JmKrVQzvMRU-ZT-EWdS-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8JmKrVQzvMRU-ZT-EWdS-2" target="8JmKrVQzvMRU-ZT-EWdS-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8JmKrVQzvMRU-ZT-EWdS-2" value="tekita string andmetüüpi muutuja mis on hetkel tühi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="140" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8JmKrVQzvMRU-ZT-EWdS-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8JmKrVQzvMRU-ZT-EWdS-4" target="8JmKrVQzvMRU-ZT-EWdS-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8JmKrVQzvMRU-ZT-EWdS-4" value="kuva kasutajale sõnum &quot;Hello World&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="260" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8JmKrVQzvMRU-ZT-EWdS-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8JmKrVQzvMRU-ZT-EWdS-6" target="8JmKrVQzvMRU-ZT-EWdS-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8JmKrVQzvMRU-ZT-EWdS-6" value="oota kuni kasutaja sisestab muutujasse &quot;sõnum &quot; mingisuguse teksti." style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="87.5" y="380" width="135" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8JmKrVQzvMRU-ZT-EWdS-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8JmKrVQzvMRU-ZT-EWdS-8" target="8JmKrVQzvMRU-ZT-EWdS-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8JmKrVQzvMRU-ZT-EWdS-8" value="kuva kasutajale muutujas &quot;sõnum&quot; olev tekst." style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="85" y="500" width="140" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="8JmKrVQzvMRU-ZT-EWdS-10" value="lõpp" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="620" width="120" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
