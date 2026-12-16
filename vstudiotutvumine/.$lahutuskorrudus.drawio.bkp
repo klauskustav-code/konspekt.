@@ -1,0 +1,73 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Leht-1" id="vkYRL-dtNQRLYHkWz-wz">
+    <mxGraphModel dx="1090" dy="1219" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="gk6F6UZVcChHDialGGFz-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gk6F6UZVcChHDialGGFz-1" target="gk6F6UZVcChHDialGGFz-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-1" value="algus" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gk6F6UZVcChHDialGGFz-3" target="gk6F6UZVcChHDialGGFz-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-3" value="tekita täisarvu andmetüüpi muutuja &quot;arv1&quot; kus väärtus on hetkel 0" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="280" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gk6F6UZVcChHDialGGFz-5" target="gk6F6UZVcChHDialGGFz-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-5" value="tekita täisarvu andmetüüpi muutuja &quot;arv2&quot; kus väärtus on hetkel 0" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="320" width="280" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gk6F6UZVcChHDialGGFz-7" target="gk6F6UZVcChHDialGGFz-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-7" value="oota kuni kasutaja sisestab muutujasse &quot;arv1&quot; arvväärtuse." style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="62.5" y="610" width="235" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gk6F6UZVcChHDialGGFz-9" target="gk6F6UZVcChHDialGGFz-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-9" value="oota kuni kasutaja sisestab muutujasse &quot;arv2&quot; arvväärtuse." style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="62.5" y="920" width="235" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gk6F6UZVcChHDialGGFz-12" target="gk6F6UZVcChHDialGGFz-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-12" value="kuva sõnum &quot;sisesta esimene arv&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="460" width="280" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gk6F6UZVcChHDialGGFz-15" target="gk6F6UZVcChHDialGGFz-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-15" value="kuva sõnum &quot;sisesta teine arv&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="790" width="280" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gk6F6UZVcChHDialGGFz-23" target="gk6F6UZVcChHDialGGFz-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-23" value="tekita andmetüüpi muutuja &quot;lahutus&quot; kus väärtus on muutuja &quot;arv1&quot; - muutuja &quot;arv2&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1090" width="280" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gk6F6UZVcChHDialGGFz-25" target="gk6F6UZVcChHDialGGFz-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-25" value="tekita andmetüüpi muutuja &quot;tulemus&quot; kus väärtus on muutuj &quot;lahutus&quot; * 2" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1230" width="280" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gk6F6UZVcChHDialGGFz-27" target="gk6F6UZVcChHDialGGFz-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-27" value="kuva kasutajale muutuja summa väärtus, koos sõnumiga &quot;tehte tulemus on&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="37.5" y="1360" width="285" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="gk6F6UZVcChHDialGGFz-29" value="lõpp" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1530" width="200" height="70" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
